@@ -1,0 +1,3 @@
+Mobile Console depends on Notification Service.
+Notification Service uses Message Broker.
+Message Broker managed by Messaging Team.

@@ -1,0 +1,5 @@
+# Install only integrations you need; large neural model weights not downloaded by application.
+sentence-transformers
+neo4j
+mcp
+numpy

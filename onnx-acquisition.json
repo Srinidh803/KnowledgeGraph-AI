@@ -1,0 +1,76 @@
+{
+  "model_source": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/tree/e9a7bebe3474e74e8193da1a05abb5b5291dcb6a",
+  "license": "Apache-2.0",
+  "model_server_reported_size": 90405214,
+  "model_server_x_linked_etag": "6fd5d72fe4589f189f8ebc006442dbb529bb7ce38f8082112682524616046452",
+  "model_files": [
+    {
+      "name": "README.md",
+      "bytes": 10659,
+      "sha256": "766a000da416a8a45760fce75dd387cc2ba3a358f7c58b4813a7b222ddb32471"
+    },
+    {
+      "name": "config.json",
+      "bytes": 612,
+      "sha256": "953f9c0d463486b10a6871cc2fd59f223b2c70184f49815e7efbcab5d8908b41"
+    },
+    {
+      "name": "model.onnx",
+      "bytes": 90405214,
+      "sha256": "6fd5d72fe4589f189f8ebc006442dbb529bb7ce38f8082112682524616046452"
+    },
+    {
+      "name": "special_tokens_map.json",
+      "bytes": 112,
+      "sha256": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3"
+    },
+    {
+      "name": "tokenizer.json",
+      "bytes": 466247,
+      "sha256": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037"
+    },
+    {
+      "name": "tokenizer_config.json",
+      "bytes": 350,
+      "sha256": "acb92769e8195aabd29b7b2137a9e6d6e25c476a4f15aa4355c233426c61576b"
+    }
+  ],
+  "pypi_wheels": [
+    {
+      "name": "coloredlogs-15.0.1-py2.py3-none-any.whl",
+      "bytes": 46018,
+      "sha256": "612ee75c546f53e92e70049c9dbfcc18c935a2b9a53b66085ce9ef6a6e5c0934"
+    },
+    {
+      "name": "flatbuffers-24.3.25-py2.py3-none-any.whl",
+      "bytes": 26784,
+      "sha256": "8dbdec58f935f3765e4f7f3cf635ac3a77f83568138d6a2311f524ec96364812"
+    },
+    {
+      "name": "huggingface_hub-0.28.1-py3-none-any.whl",
+      "bytes": 464068,
+      "sha256": "aa6b9a3ffdae939b72c464dbb0d7f99f56e649b55c3d52406f49e0a5a620c0a7"
+    },
+    {
+      "name": "humanfriendly-10.0-py2.py3-none-any.whl",
+      "bytes": 86794,
+      "sha256": "1697e1a8a8f550fd43c2865cd84542fc175a61dcb779b6fee18cf6b6ccba1477"
+    },
+    {
+      "name": "onnxruntime-1.20.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "bytes": 13333903,
+      "sha256": "bb71a814f66517a65628c9e4a2bb530a6edd2cd5d87ffa0af0f6f773a027d99e"
+    },
+    {
+      "name": "protobuf-5.29.3-cp38-abi3-manylinux2014_x86_64.whl",
+      "bytes": 319672,
+      "sha256": "c027e08a08be10b67c06bf2370b99c811c466398c357e615ca88c91c07f0910f"
+    },
+    {
+      "name": "tokenizers-0.21.0-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "bytes": 3008868,
+      "sha256": "e84ca973b3a96894d1707e189c14a774b701596d579ffc7e69debfc036a61a04"
+    }
+  ],
+  "note": "HTTPS public source; local SHA256, model ONNX matches server LFS linked ETag. No model/wheels included in source archive."
+}

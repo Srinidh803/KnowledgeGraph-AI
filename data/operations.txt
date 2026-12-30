@@ -1,0 +1,3 @@
+Ledger Database managed by Platform Team.
+Platform Team supports Incident Response.
+Incident Response uses Pager Service.

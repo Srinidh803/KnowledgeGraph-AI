@@ -1,0 +1,120 @@
+{
+  "lexical": {
+    "mean_recall_at_2": 0.9,
+    "questions": [
+      {
+        "question": "What does Atlas Portal depend on and which database is involved?",
+        "expected": [
+          "services.txt"
+        ],
+        "retrieved": [
+          "services.txt"
+        ],
+        "recall_at_2": 1.0
+      },
+      {
+        "question": "Which team manages the database behind Billing Gateway?",
+        "expected": [
+          "operations.txt",
+          "services.txt"
+        ],
+        "retrieved": [
+          "services.txt"
+        ],
+        "recall_at_2": 0.5
+      },
+      {
+        "question": "What security team is linked to Atlas Portal via its database?",
+        "expected": [
+          "security.txt",
+          "services.txt"
+        ],
+        "retrieved": [
+          "security.txt",
+          "services.txt"
+        ],
+        "recall_at_2": 1.0
+      },
+      {
+        "question": "What broker does Mobile Console indirectly use?",
+        "expected": [
+          "other.txt"
+        ],
+        "retrieved": [
+          "other.txt"
+        ],
+        "recall_at_2": 1.0
+      },
+      {
+        "question": "How does Ledger Database connect to Incident Response?",
+        "expected": [
+          "operations.txt"
+        ],
+        "retrieved": [
+          "operations.txt"
+        ],
+        "recall_at_2": 1.0
+      }
+    ]
+  },
+  "hybrid": {
+    "mean_recall_at_2": 1.0,
+    "questions": [
+      {
+        "question": "What does Atlas Portal depend on and which database is involved?",
+        "expected": [
+          "services.txt"
+        ],
+        "retrieved": [
+          "services.txt"
+        ],
+        "recall_at_2": 1.0
+      },
+      {
+        "question": "Which team manages the database behind Billing Gateway?",
+        "expected": [
+          "operations.txt",
+          "services.txt"
+        ],
+        "retrieved": [
+          "operations.txt",
+          "services.txt"
+        ],
+        "recall_at_2": 1.0
+      },
+      {
+        "question": "What security team is linked to Atlas Portal via its database?",
+        "expected": [
+          "security.txt",
+          "services.txt"
+        ],
+        "retrieved": [
+          "security.txt",
+          "services.txt"
+        ],
+        "recall_at_2": 1.0
+      },
+      {
+        "question": "What broker does Mobile Console indirectly use?",
+        "expected": [
+          "other.txt"
+        ],
+        "retrieved": [
+          "other.txt"
+        ],
+        "recall_at_2": 1.0
+      },
+      {
+        "question": "How does Ledger Database connect to Incident Response?",
+        "expected": [
+          "operations.txt"
+        ],
+        "retrieved": [
+          "operations.txt",
+          "security.txt"
+        ],
+        "recall_at_2": 1.0
+      }
+    ]
+  }
+}

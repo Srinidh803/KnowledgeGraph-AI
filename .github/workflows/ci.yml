@@ -1,0 +1,31 @@
+name: Offline quality checks
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      KG_ENABLE_GROQ: "0"
+      KG_ENABLE_NEO4J: "0"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install base test dependencies only
+        run: python -m pip install -r requirements.txt numpy mcp==1.29.0
+      - name: Offline Python tests
+        run: python -m unittest discover -s tests -v
+      - name: UI project switch regression
+        run: node tests/ui_race_test.js
+      - name: Local read-only MCP smoke
+        run: python mcp_smoke.py
+      - name: Reproduce synthetic baseline
+        run: python benchmark.py

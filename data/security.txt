@@ -1,0 +1,3 @@
+Audit Pipeline uses Ledger Database.
+Audit Pipeline owned by Security Team.
+Security Team maintains policy records.

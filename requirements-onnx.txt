@@ -1,0 +1,9 @@
+# CPU-only qualification path (Python 3.12 Linux was verified); no Torch.
+onnxruntime==1.20.1
+tokenizers==0.21.0
+numpy==2.3.5
+flatbuffers==24.3.25
+protobuf==5.29.3
+coloredlogs==15.0.1
+humanfriendly==10.0
+huggingface-hub==0.28.1

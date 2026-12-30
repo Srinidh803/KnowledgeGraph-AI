@@ -1,0 +1,3 @@
+Atlas Portal depends on Billing Gateway.
+Atlas Portal provides Customer Dashboard.
+Billing Gateway uses Ledger Database.
